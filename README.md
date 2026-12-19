@@ -107,7 +107,7 @@ Every skill reads from and writes back to the same wiki. Knowledge compounds —
 
 ```text
 Set up EmpiricalWiki for me:
-1. Clone https://github.com/Lambenthan/empiricalwiki.git and cd into it.
+1. Clone https://github.com/fishball0703/empiricalwiki.git and cd into it.
 2. Run ./setup.sh --lang zh   (Windows: powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Lang zh; use --lang en for English).
 3. Verify the setup: .venv/ exists, .env was created, .claude/settings.local.json is present.
 4. Then tell me: where to drop my PDFs, and the exact command to ingest my first paper.
@@ -119,7 +119,7 @@ Prefer to do it by hand? Same steps below.
 
 ```bash
 # 1. Get the project
-git clone https://github.com/Lambenthan/empiricalwiki.git
+git clone https://github.com/fishball0703/empiricalwiki.git
 cd empiricalwiki
 
 # 2. Install Claude Code
@@ -545,7 +545,7 @@ EmpiricalWiki 严格遵循 Karpathy 原始 gist 的三层结构：
 
 ```text
 帮我配置 EmpiricalWiki：
-1. clone https://github.com/Lambenthan/empiricalwiki.git 并进入目录。
+1. clone https://github.com/fishball0703/empiricalwiki.git 并进入目录。
 2. 运行 ./setup.sh --lang zh（Windows 用 powershell -ExecutionPolicy Bypass -File .\setup.ps1 -Lang zh）。
 3. 检查配置结果：.venv/ 已创建、.env 已生成、.claude/settings.local.json 存在。
 4. 完成后告诉我：论文 PDF 该放进哪个目录，以及消化第一篇论文的确切命令。
@@ -556,7 +556,7 @@ EmpiricalWiki 严格遵循 Karpathy 原始 gist 的三层结构：
 想手动安装？下面是同样的步骤。
 
 ```bash
-git clone https://github.com/Lambenthan/empiricalwiki.git && cd empiricalwiki
+git clone https://github.com/fishball0703/empiricalwiki.git && cd empiricalwiki
 
 # 安装 Claude Code
 npm install -g @anthropic-ai/claude-code
